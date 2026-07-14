@@ -93,7 +93,7 @@ def main():
         "the two domains. Velocity is the ISO-10816-standard measurement for overall "
         "vibration severity, so it's plausible it does better/worse than acceleration "
         "depending on the fault type and frequency range involved — there's no "
-        "assumption baked in here about which one should win."
+        "assumption."
     )
 
 
